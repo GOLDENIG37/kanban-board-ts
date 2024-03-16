@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: #0f1117;
+    color: #e8eaf0;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2f45;
+    border-radius: 2px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a4060;
+  }
+}
+
+@layer utilities {
+  .bg-surface   { background-color: #1a1d27; }
+  .bg-surface-2 { background-color: #21253a; }
+  .bg-surface-3 { background-color: #282d42; }
+
+  .text-accent-blue  { color: #4f7fe8; }
+  .text-accent-green { color: #4fcd8a; }
+  .text-accent-red   { color: #e85c4f; }
+  .text-accent-amber { color: #e8b84f; }
+
+  .bg-accent-blue\/10  { background-color: rgba(79, 127, 232, 0.10); }
+  .bg-accent-blue\/15  { background-color: rgba(79, 127, 232, 0.15); }
+  .bg-accent-green\/10 { background-color: rgba(79, 205, 138, 0.10); }
+  .bg-accent-red\/10   { background-color: rgba(232, 92,  79,  0.10); }
+
+  .border-accent-blue\/30 { border-color: rgba(79, 127, 232, 0.30); }
+  .border-accent-blue\/50 { border-color: rgba(79, 127, 232, 0.50); }
+
+  .ring-accent-blue\/30 { --tw-ring-color: rgba(79, 127, 232, 0.30); }
+}
+/* scrollbar polish */
