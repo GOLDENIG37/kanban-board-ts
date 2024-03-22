@@ -143,3 +143,4 @@ export default function App() {
     </div>
   )
 }
+// keyboard sensor configured with sortableKeyboardCoordinates
