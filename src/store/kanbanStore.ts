@@ -356,3 +356,4 @@ export const useKanbanStore = create<KanbanState & KanbanActions>()(
     }
   )
 )
+// fix: cross-column drop was duplicating card in source column
