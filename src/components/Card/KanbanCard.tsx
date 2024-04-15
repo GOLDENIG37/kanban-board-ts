@@ -112,3 +112,4 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({ card, overlay }) => {
     </div>
   )
 }
+// aria-label added to all card buttons
