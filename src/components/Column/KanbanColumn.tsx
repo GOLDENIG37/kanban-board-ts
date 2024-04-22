@@ -79,3 +79,4 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({ column }) => {
     </div>
   )
 }
+// empty column drop zone shown when no cards
